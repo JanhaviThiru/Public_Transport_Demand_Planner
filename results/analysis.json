@@ -1,0 +1,192 @@
+{
+ "examples": [
+  {
+   "case": "Quiet period, correctly low",
+   "station": "Vajarahalli",
+   "time": "2025-09-24 05:00:00",
+   "pred": 32,
+   "low": 16,
+   "high": 48,
+   "actual": 30,
+   "thresholds": [
+    266,
+    332,
+    488
+   ],
+   "recommended": "Low",
+   "action": "Normal or low service",
+   "monitor": false,
+   "actual_level": "Low",
+   "in_range": true
+  },
+  {
+   "case": "Ordinary demand, normal service",
+   "station": "Nagasandra",
+   "time": "2025-09-27 21:00:00",
+   "pred": 578,
+   "low": 507,
+   "high": 649,
+   "actual": 530,
+   "thresholds": [
+    516,
+    747,
+    984
+   ],
+   "recommended": "Medium",
+   "action": "Normal service",
+   "monitor": false,
+   "actual_level": "Medium",
+   "in_range": true
+  },
+  {
+   "case": "Rising demand, increase frequency",
+   "station": "Pattanagere",
+   "time": "2025-09-25 10:00:00",
+   "pred": 452,
+   "low": 381,
+   "high": 524,
+   "actual": 411,
+   "thresholds": [
+    238,
+    404,
+    692
+   ],
+   "recommended": "High",
+   "action": "Increase service frequency",
+   "monitor": false,
+   "actual_level": "High",
+   "in_range": true
+  },
+  {
+   "case": "Peak surge, additional service",
+   "station": "Srirampura",
+   "time": "2025-09-24 09:00:00",
+   "pred": 1071,
+   "low": 919,
+   "high": 1222,
+   "actual": 1069,
+   "thresholds": [
+    278,
+    367,
+    596
+   ],
+   "recommended": "Very high",
+   "action": "Consider additional service",
+   "monitor": false,
+   "actual_level": "Very high",
+   "in_range": true
+  },
+  {
+   "case": "Upper bound raised the level (monitor)",
+   "station": "Magadi Road",
+   "time": "2025-09-29 13:00:00",
+   "pred": 344,
+   "low": 273,
+   "high": 415,
+   "actual": 408,
+   "thresholds": [
+    316,
+    406,
+    968
+   ],
+   "recommended": "High",
+   "action": "Increase service frequency",
+   "monitor": true,
+   "actual_level": "High",
+   "in_range": true
+  },
+  {
+   "case": "Failure case: demand under-recommended",
+   "station": "Ragigudda",
+   "time": "2025-09-27 19:00:00",
+   "pred": 182,
+   "low": 139,
+   "high": 224,
+   "actual": 282,
+   "thresholds": [
+    107,
+    171,
+    240
+   ],
+   "recommended": "High",
+   "action": "Increase service frequency",
+   "monitor": false,
+   "actual_level": "Very high",
+   "in_range": false
+  }
+ ],
+ "sensitivity": [
+  {
+   "thresholds": "P40/P70/P85",
+   "range_q": 0.7,
+   "coverage_pct": 71.34036144578313,
+   "avg_width": 82.01448606073383,
+   "agreement_pct": 79.66867469879519,
+   "high_demand_missed_pct": 7.90433725172274
+  },
+  {
+   "thresholds": "P40/P70/P85",
+   "range_q": 0.8,
+   "coverage_pct": 79.75401606425703,
+   "avg_width": 110.36883570073562,
+   "agreement_pct": 76.64156626506025,
+   "high_demand_missed_pct": 5.81678151601135
+  },
+  {
+   "thresholds": "P40/P70/P85",
+   "range_q": 0.9,
+   "coverage_pct": 89.83935742971887,
+   "avg_width": 166.74447644830778,
+   "agreement_pct": 70.69277108433735,
+   "high_demand_missed_pct": 3.4049452776651807
+  },
+  {
+   "thresholds": "P50/P75/P90",
+   "range_q": 0.7,
+   "coverage_pct": 71.34036144578313,
+   "avg_width": 82.01448606073383,
+   "agreement_pct": 79.73895582329317,
+   "high_demand_missed_pct": 8.09108527131783
+  },
+  {
+   "thresholds": "P50/P75/P90",
+   "range_q": 0.8,
+   "coverage_pct": 79.75401606425703,
+   "avg_width": 110.36883570073562,
+   "agreement_pct": 76.60140562248996,
+   "high_demand_missed_pct": 5.57170542635659
+  },
+  {
+   "thresholds": "P50/P75/P90",
+   "range_q": 0.9,
+   "coverage_pct": 89.83935742971887,
+   "avg_width": 166.74447644830778,
+   "agreement_pct": 70.96887550200803,
+   "high_demand_missed_pct": 3.2218992248062017
+  },
+  {
+   "thresholds": "P60/P80/P95",
+   "range_q": 0.7,
+   "coverage_pct": 71.34036144578313,
+   "avg_width": 82.01448606073383,
+   "agreement_pct": 81.73192771084338,
+   "high_demand_missed_pct": 7.522388059701493
+  },
+  {
+   "thresholds": "P60/P80/P95",
+   "range_q": 0.8,
+   "coverage_pct": 79.75401606425703,
+   "avg_width": 110.36883570073562,
+   "agreement_pct": 78.644578313253,
+   "high_demand_missed_pct": 5.462686567164179
+  },
+  {
+   "thresholds": "P60/P80/P95",
+   "range_q": 0.9,
+   "coverage_pct": 89.83935742971887,
+   "avg_width": 166.74447644830778,
+   "agreement_pct": 72.61546184738957,
+   "high_demand_missed_pct": 3.5522388059701497
+  }
+ ]
+}

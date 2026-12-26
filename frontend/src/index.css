@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1c1236;
+  --color-plum: #6a2c91;
+  --color-leaf: #1f9d57;
+  --color-mist: #f1f0f7;
+  --color-mut: #625e7c;
+  --color-line: #dcd9ea;
+  --color-amber: #e8961e;
+  --color-danger: #d6362f;
+  --color-sky: #5b8def;
+
+  --font-sans: Figtree, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", sans-serif;
+
+  /* single layout breakpoint: nav collapses and grids stack below 900px */
+  --breakpoint-wide: 56.25rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-mist text-ink text-[15px] leading-[1.55];
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-[-0.02em];
+  }
+  a:focus-visible,
+  button:focus-visible,
+  select:focus-visible,
+  input:focus-visible {
+    outline: 3px solid #b99be0;
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@utility metro-line {
+  background: linear-gradient(90deg, var(--color-plum) 50%, var(--color-leaf) 50%);
+}
